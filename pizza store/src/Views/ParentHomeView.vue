@@ -7,7 +7,7 @@ const isCartOpen = ref(false);
 
 function toggleCart (){
   isCartOpen.value = !isCartOpen.value;
-  console.log(isCartOpen.value);
+  
 }
 
 
@@ -15,29 +15,6 @@ function toggleCart (){
 
 <template>
 
-
-   
-   <!-- SIGN OUT MODAL CONTENT  -->
-   <!-- <template v-slot:user-log-out-modal>
-<div class="modal"  id="signOutModal" tabindex="-1" role="dialog">
-  <div class="modal-dialog" role="document">
-    <div class="modal-content">
-      <div class="modal-header w-100">
-        <h5 class="modal-title">Account Sign Out</h5>
-        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-          <span aria-hidden="true">&times;</span>
-        </button>
-      </div>
-      <div class="modal-body text-center">
-        <p>Signing Out......</p>
-      </div>
-      <div class="modal-footer">
-        <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
-      </div>
-    </div>
-  </div>
-</div>
-   </template> -->
 <Nav>
 
     <!-- NEW NAV WITH SIGN OUT MODAL -->
